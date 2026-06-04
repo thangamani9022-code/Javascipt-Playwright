@@ -5,3 +5,5 @@ const products = await page.locator('//div[@id="container"]//descendant::div[@di
 console.log('Products count:',products.length);
 console.log('Name of products:',products);
 });
+
+console.log('Test completed');
