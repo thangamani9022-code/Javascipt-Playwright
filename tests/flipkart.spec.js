@@ -7,3 +7,4 @@ console.log('Name of products:',products);
 });
 
 console.log('Test completed');
+console.log('Test added');
